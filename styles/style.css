@@ -160,11 +160,6 @@ ol {
   color: #545050;
 }
 
-.content__card-link {
-  color: inherit;
-  text-decoration: none;
-}
-
 .content__video-card-title {
   font-family: Oswald, sans-serif;
   font-size: 30px;
